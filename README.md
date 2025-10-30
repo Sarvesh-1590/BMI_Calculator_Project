@@ -30,3 +30,16 @@ A simple Python GUI application built with **Tkinter** that calculates the **Bod
    ```bash
    git clone https://github.com/Sarvesh-1590/BMI_Calculator_Project.git
    cd BMI_Calculator_Project
+2.Install dependencies:
+
+  pip install mysql-connector-python
+
+
+3.Create MySQL database:
+
+  CREATE DATABASE bmi_db;
+
+
+4.Run the app:
+
+  python main.py
